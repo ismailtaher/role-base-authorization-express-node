@@ -12,9 +12,9 @@ const verifyJWT = (req, res, next) => {
 
   jwt.verify(token, process.env.ACCESS_TOKEN_SECRET, (err, decoded) => {
     if (err) return res.sendStatus(403); // invalid token
-    console.log('Decoded token:', decoded);
+    /* console.log('Decoded token:', decoded);
     console.log('Decoded username:', decoded?.UserInfo?.username);
-    console.log('Decoded roles:', decoded?.UserInfo?.roles);
+    console.log('Decoded roles:', decoded?.UserInfo?.roles); */
     req.user = decoded.UserInfo.username;
     req.roles = decoded.UserInfo.roles;
     next();
