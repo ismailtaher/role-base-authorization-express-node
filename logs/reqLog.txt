@@ -162,3 +162,4 @@
 20250803	16:45:02	00050f38-e15e-441e-97eb-668b0df1a94d	GET	undefined	/refresh 
 20250803	16:45:05	c83aa3fd-c4fe-4075-bb28-80760116db39	GET	undefined	/refresh 
 20250803	16:48:08	6703a519-1591-4306-ab2b-e606b11614b6	GET	undefined	/logout 
+20250804	16:57:24	8cd75dd1-ba85-45d9-bdaa-37da302ce758	POST	undefined	/register 

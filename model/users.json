@@ -1,1 +1,20 @@
-[{"username":"walt2","password":"$2b$10$DgoMLCPIRAw4lTI9YtXyu.ESZnbxBeX6w4EXvHT8nXJFIkU8WL18G"},{"username":"walt1","password":"$2b$10$tkiBKItIhWySjhiwqJIjkeZCbRY0u64KsblbWVnaJyFm9Lfnq4DZm","refreshToken":""}]
+[
+  {
+    "username": "walt2",
+    "roles": { "User": 2001, "Editor": 1984, "Admin": 5150 },
+    "password": "$2b$10$DgoMLCPIRAw4lTI9YtXyu.ESZnbxBeX6w4EXvHT8nXJFIkU8WL18G"
+  },
+  {
+    "username": "walt1",
+    "roles": { "User": 2001, "Editor": 1984 },
+    "password": "$2b$10$tkiBKItIhWySjhiwqJIjkeZCbRY0u64KsblbWVnaJyFm9Lfnq4DZm",
+    "refreshToken": ""
+  },
+  {
+    "username": "ismail1",
+    "roles": {
+      "User": 2001
+    },
+    "password": "$2b$10$fL7TC2Z0R0wyea24yG62hOH8hf0Az7gcMjP5SjfXwBdmzDKuzNr5W"
+  }
+]
